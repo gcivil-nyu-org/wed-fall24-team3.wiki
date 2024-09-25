@@ -38,4 +38,4 @@ The major epics for EventSphere are:
 ### Context Diagram
 The high-level context diagram highlights the interactions between **Event Organizers**, **Event Seekers**, and the **EventSphere Platform**. This diagram helps understand the key components and actors involved in the system.
 
-![Context Diagram](./system_diagrams/SE Context diagram.png)
+![Context diagram](https://github.com/gcivil-nyu-org/wed-fall24-team3/blob/suprateek/system_diagrams/SE_Context_diagram.png)
